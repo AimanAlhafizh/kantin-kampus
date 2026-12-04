@@ -15,9 +15,8 @@ def harga_menu(kode):
     elif kode == 2:
         return 12000
     elif kode == 3:
-        return 7000
-    else:
-        return 0
+        
+        return 6000
     
 if __name__ == "__main__":
     print(nama_menu(1), harga_menu(1))
